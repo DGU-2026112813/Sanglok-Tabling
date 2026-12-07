@@ -15,11 +15,11 @@ SoftwareSerial bleSerial(4, 5);
 SoftwareSerial camSerial(6, 7);
 
 #define SLAVE_ADDR 8
-String ssid = "iPhone (2)";
-String password = "00000000";
-String channelID = "3575701";
-String readAPIKey = "3POS7UAZ8ORHNEJ4";
-String writeAPIKey = "BQE48OJR5W88S5UR";
+String ssid = "______";
+String password = "________";
+String channelID = "_______";
+String readAPIKey = "_____________";
+String writeAPIKey = "_____________";
 
 const int FSR_THRESHOLD = 200;
 const int DIST_THRESHOLD = 15;
